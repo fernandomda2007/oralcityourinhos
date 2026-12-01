@@ -1,0 +1,1562 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Oral City em Ourinhos | Implantes e Harmonização Facial</title>
+  <meta
+    name="description"
+    content="Implantes dentários, ortodontia e harmonização facial no centro de Ourinhos, SP. Conheça os profissionais da Oral City e agende sua avaliação pelo WhatsApp."
+  />
+
+  <!-- Google Fonts: Barlow Condensed (títulos monumentais e cabeçalhos de seção) + DM Sans (corpo e UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Barlow Condensed"', 'Impact', 'sans-serif'],
+            sans: ['"DM Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            ink: '#1e1924',
+            inkMuted: '#463c50',
+            cream: '#fbf7f3',
+            indigoStart: '#6a5ae0',
+            indigoEnd: '#5848d6',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root {
+      --ink-primary: #1e1924;
+      --ink-secondary: #463c50;
+      --cream-title: #fbf7f3;
+      --glass-surface: rgba(255, 255, 255, 0.48);
+      --glass-surface-strong: rgba(255, 255, 255, 0.64);
+      --glass-border: rgba(255, 255, 255, 0.56);
+    }
+
+    html {
+      font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+      color: var(--ink-primary);
+      background-color: #c9b5c4;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: clip;
+    }
+
+    /* Fundo atmosférico contínuo lavanda / rosé / malva com halos pêssego e lilás */
+    body {
+      min-height: 100vh;
+      overflow-x: clip;
+      background:
+        radial-gradient(92% 58% at 50% 0%, rgba(184, 169, 220, 0.62) 0%, transparent 72%),
+        radial-gradient(76% 48% at 10% 24%, rgba(248, 210, 180, 0.44) 0%, transparent 66%),
+        radial-gradient(80% 52% at 90% 34%, rgba(184, 169, 220, 0.52) 0%, transparent 68%),
+        radial-gradient(72% 44% at 50% 60%, rgba(248, 210, 180, 0.46) 0%, transparent 70%),
+        radial-gradient(96% 58% at 50% 100%, rgba(184, 169, 220, 0.52) 0%, transparent 74%),
+        linear-gradient(180deg, #c9b5c4 0%, #d8bec7 46%, #c3b7cf 100%);
+    }
+
+    /* Compensação de rolagem para o cabeçalho fixo */
+    section[id] {
+      scroll-margin-top: 90px;
+    }
+
+    :focus-visible {
+      outline: 2px solid #5848d6;
+      outline-offset: 3px;
+      border-radius: 10px;
+    }
+
+    /* Superfícies em vidro fosco (Glassmorphism) */
+    .glass-hero-frame {
+      background: linear-gradient(
+        165deg,
+        rgba(255, 255, 255, 0.34) 0%,
+        rgba(255, 255, 255, 0.22) 56%,
+        rgba(255, 240, 228, 0.34) 100%
+      );
+      border: 1px solid rgba(255, 255, 255, 0.56);
+      box-shadow:
+        0 28px 72px -22px rgba(42, 31, 66, 0.22),
+        inset 0 1px 0 rgba(255, 255, 255, 0.72);
+      -webkit-backdrop-filter: blur(18px);
+      backdrop-filter: blur(18px);
+    }
+
+    .glass-card {
+      background: linear-gradient(
+        160deg,
+        rgba(255, 255, 255, 0.64) 0%,
+        rgba(255, 255, 255, 0.44) 100%
+      );
+      border: 1px solid var(--glass-border);
+      box-shadow:
+        0 20px 48px -20px rgba(42, 31, 66, 0.16),
+        inset 0 1px 0 rgba(255, 255, 255, 0.78);
+      -webkit-backdrop-filter: blur(18px);
+      backdrop-filter: blur(18px);
+    }
+
+    .glass-card-strong {
+      background: linear-gradient(
+        160deg,
+        rgba(255, 255, 255, 0.72) 0%,
+        rgba(255, 255, 255, 0.52) 100%
+      );
+      border: 1px solid rgba(255, 255, 255, 0.68);
+      box-shadow:
+        0 24px 56px -22px rgba(42, 31, 66, 0.18),
+        inset 0 1px 0 rgba(255, 255, 255, 0.85);
+      -webkit-backdrop-filter: blur(18px);
+      backdrop-filter: blur(18px);
+    }
+
+    .glass-pill {
+      background: rgba(255, 255, 255, 0.36);
+      border: 1px solid rgba(255, 255, 255, 0.58);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7);
+      -webkit-backdrop-filter: blur(16px);
+      backdrop-filter: blur(16px);
+    }
+
+    /* Cabeçalho fixo com vidro mais definido ao iniciar a rolagem */
+    .site-header {
+      transition: background-color 240ms ease, border-color 240ms ease, box-shadow 240ms ease;
+    }
+
+    .site-header.is-scrolled {
+      background: rgba(250, 245, 249, 0.74);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.62);
+      box-shadow: 0 12px 32px -16px rgba(30, 25, 36, 0.18);
+      -webkit-backdrop-filter: blur(18px);
+      backdrop-filter: blur(18px);
+    }
+
+    /* Botão principal em pílula índigo-violeta luminoso (assinatura da referência) */
+    .btn-primary-indigo {
+      background: linear-gradient(135deg, #6a5ae0 0%, #5848d6 100%);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.34);
+      box-shadow:
+        0 14px 32px -8px rgba(88, 72, 214, 0.52),
+        inset 0 1px 1px rgba(255, 255, 255, 0.5);
+      transition: transform 150ms cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 180ms ease, filter 180ms ease;
+    }
+
+    .btn-primary-indigo:hover {
+      filter: brightness(1.06);
+      box-shadow:
+        0 18px 38px -8px rgba(88, 72, 214, 0.62),
+        inset 0 1px 1px rgba(255, 255, 255, 0.62);
+    }
+
+    .btn-primary-indigo:active {
+      transform: scale(0.975);
+    }
+
+    .btn-secondary-glass {
+      background: rgba(255, 255, 255, 0.54);
+      border: 1px solid rgba(255, 255, 255, 0.72);
+      color: var(--ink-primary);
+      box-shadow:
+        0 8px 22px -12px rgba(42, 31, 66, 0.16),
+        inset 0 1px 0 rgba(255, 255, 255, 0.82);
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
+      transition: transform 150ms cubic-bezier(0.2, 0.8, 0.2, 1), background-color 160ms ease, border-color 160ms ease;
+    }
+
+    .btn-secondary-glass:hover {
+      background: rgba(255, 255, 255, 0.76);
+      border-color: rgba(255, 255, 255, 0.9);
+    }
+
+    .btn-secondary-glass:active {
+      transform: scale(0.975);
+    }
+
+    /* Tipografia monumental ORAL / CITY translúcida no fundo da Hero */
+    .hero-monumental-oral {
+      font-family: 'Barlow Condensed', Impact, sans-serif;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: rgba(251, 247, 243, 0.72);
+      line-height: 0.82;
+      letter-spacing: 0.04em;
+      text-shadow: 0 12px 38px rgba(90, 72, 122, 0.14);
+      user-select: none;
+    }
+
+    .hero-monumental-city {
+      font-family: 'Barlow Condensed', Impact, sans-serif;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: rgba(251, 247, 243, 0.86);
+      line-height: 1;
+      letter-spacing: 0.42em;
+      text-shadow: 0 8px 24px rgba(90, 72, 122, 0.15);
+      user-select: none;
+    }
+
+    /* Títulos condensados de seção em creme/branco editorial */
+    .section-display-title {
+      font-family: 'Barlow Condensed', Impact, sans-serif;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.025em;
+      color: var(--cream-title);
+      text-shadow: 0 6px 24px rgba(58, 44, 86, 0.18);
+    }
+
+    /* Flutuação suave (4px em 8s) e efeito 3D tilt para o medalhão da Oral City */
+    @keyframes floatMedallion {
+      0%, 100% {
+        transform: translate3d(0, 0px, 0);
+      }
+      50% {
+        transform: translate3d(0, -4px, 0);
+      }
+    }
+
+    @keyframes sheenGlow {
+      0%, 100% {
+        opacity: 0.65;
+        transform: translate3d(-3px, 0, 0) scale(1);
+      }
+      50% {
+        opacity: 0.94;
+        transform: translate3d(4px, -2px, 0) scale(1.04);
+      }
+    }
+
+    .medallion-float {
+      animation: floatMedallion 8s ease-in-out infinite;
+      will-change: transform;
+    }
+
+    .medallion-tilt-stage {
+      perspective: 1100px;
+    }
+
+    .medallion-tilt-inner {
+      transform-style: preserve-3d;
+      transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .sheen-glow {
+      animation: sheenGlow 7.5s ease-in-out infinite;
+    }
+
+    /* Animação única suave de entrada na rolagem */
+    .reveal-block {
+      opacity: 0;
+      transform: translate3d(0, 14px, 0);
+      transition: opacity 520ms cubic-bezier(0.22, 1, 0.36, 1), transform 520ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal-block.is-visible {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+    }
+
+    /* Barra inferior fixa inteligente no celular */
+    .mobile-sticky-bar {
+      padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+      transform: translate3d(0, 115%, 0);
+      opacity: 0;
+      pointer-events: none;
+      transition: transform 260ms cubic-bezier(0.22, 1, 0.36, 1), opacity 220ms ease;
+    }
+
+    .mobile-sticky-bar.is-shown {
+      transform: translate3d(0, 0, 0);
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    /* Respeito rigoroso a prefers-reduced-motion */
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      .medallion-float,
+      .sheen-glow {
+        animation: none !important;
+      }
+      .reveal-block {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+      .btn-primary-indigo,
+      .btn-secondary-glass,
+      .site-header,
+      .mobile-sticky-bar,
+      .medallion-tilt-inner {
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+
+<body class="text-ink selection:bg-[#6a5ae0]/25 selection:text-ink">
+  <!-- Link acessível para pular navegação -->
+  <a
+    href="#inicio"
+    class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:bg-[#5848d6] focus:text-white focus:px-4 focus:py-2.5 focus:rounded-xl focus:text-sm focus:font-semibold"
+  >
+    Pular para o conteúdo principal
+  </a>
+
+  <!-- ===================================================================== -->
+  <!-- CABEÇALHO FIXO EM VIDRO FOSCO                                         -->
+  <!-- ===================================================================== -->
+  <header id="site-header" class="site-header fixed top-0 inset-x-0 z-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-[74px] flex items-center justify-between gap-3">
+      <!-- Esquerda: símbolo minimalista da Oral City (dente + skyline) + texto -->
+      <a
+        href="#inicio"
+        aria-label="Oral City Implantes e Harmonização Facial — Início"
+        class="inline-flex items-center gap-2.5 min-h-[44px] py-1 shrink-0 group"
+      >
+        <span class="w-9 h-9 rounded-full glass-pill inline-flex items-center justify-center shadow-sm" aria-hidden="true">
+          <svg class="w-6 h-6" viewBox="0 0 64 64" fill="none">
+            <circle cx="32" cy="32" r="28" stroke="#1e1924" stroke-opacity="0.82" stroke-width="2.4" />
+            <path d="M18 39 C14 23, 21 15, 31 19 C36 21, 43 13, 49 18 C53 22, 51 31, 47 39" stroke="#1e1924" stroke-opacity="0.86" stroke-width="2.3" stroke-linecap="round" />
+            <rect x="23" y="30" width="4" height="10" fill="#1e1924" fill-opacity="0.85" />
+            <rect x="28.5" y="23" width="5" height="17" fill="#1e1924" fill-opacity="0.9" />
+            <rect x="35" y="32" width="3.8" height="8" fill="#1e1924" fill-opacity="0.82" />
+            <rect x="40" y="27" width="4" height="13" fill="#1e1924" fill-opacity="0.86" />
+            <line x1="19" y1="40.5" x2="45" y2="40.5" stroke="#1e1924" stroke-opacity="0.82" stroke-width="1.8" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span class="flex flex-col leading-none">
+          <span class="text-[16px] font-bold tracking-[-0.02em] text-ink">Oral City</span>
+          <span class="hidden sm:block text-[10px] font-semibold tracking-[0.1em] uppercase text-inkMuted mt-0.5">Ourinhos · SP</span>
+        </span>
+      </a>
+
+      <!-- Centro (Desktop): Pílula translúcida com links de âncora -->
+      <nav aria-label="Navegação principal" class="hidden md:flex items-center gap-1 px-2 py-1.5 rounded-full glass-pill">
+        <a href="#tratamentos" class="px-4 py-2 rounded-full text-[14px] font-medium text-ink hover:bg-white/50 transition-colors">Tratamentos</a>
+        <a href="#profissionais" class="px-4 py-2 rounded-full text-[14px] font-medium text-ink hover:bg-white/50 transition-colors">Profissionais</a>
+        <a href="#avaliacoes" class="px-4 py-2 rounded-full text-[14px] font-medium text-ink hover:bg-white/50 transition-colors">Avaliações</a>
+        <a href="#localizacao" class="px-4 py-2 rounded-full text-[14px] font-medium text-ink hover:bg-white/50 transition-colors">Localização</a>
+      </nav>
+
+      <!-- Direita: Botão de agendamento + menu acessível no celular -->
+      <div class="flex items-center gap-2">
+        <!-- Desktop CTA -->
+        <a
+          data-wa-key="general"
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="hidden sm:inline-flex items-center justify-center min-h-[44px] px-5 rounded-full btn-primary-indigo text-[14px] font-semibold whitespace-nowrap"
+        >
+          Agendar avaliação
+        </a>
+
+        <!-- Mobile CTA compacto -->
+        <a
+          data-wa-key="general"
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="sm:hidden inline-flex items-center justify-center min-h-[44px] px-4 rounded-full btn-primary-indigo text-[14px] font-semibold whitespace-nowrap"
+        >
+          Agendar
+        </a>
+
+        <!-- Botão de menu hambúrguer acessível (Mobile) -->
+        <button
+          id="mobile-menu-btn"
+          type="button"
+          aria-label="Abrir menu de navegação"
+          aria-expanded="false"
+          aria-controls="mobile-menu-drawer"
+          class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-full glass-pill text-ink hover:bg-white/60 transition-colors"
+        >
+          <svg id="menu-icon-open" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="4" y1="8" x2="20" y2="8" />
+            <line x1="4" y1="16" x2="20" y2="16" />
+          </svg>
+          <svg id="menu-icon-close" class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="6" y1="6" x2="18" y2="18" />
+            <line x1="18" y1="6" x2="6" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu Drawer Mobile em vidro fosco -->
+    <div
+      id="mobile-menu-drawer"
+      class="md:hidden hidden mx-4 mt-2 rounded-3xl glass-card-strong p-3"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Menu de navegação"
+    >
+      <nav class="flex flex-col gap-1">
+        <a href="#inicio" class="mobile-nav-link min-h-[48px] px-4 rounded-2xl flex items-center text-[15px] font-semibold text-ink hover:bg-white/60">Início</a>
+        <a href="#tratamentos" class="mobile-nav-link min-h-[48px] px-4 rounded-2xl flex items-center text-[15px] font-semibold text-ink hover:bg-white/60">Tratamentos</a>
+        <a href="#profissionais" class="mobile-nav-link min-h-[48px] px-4 rounded-2xl flex items-center text-[15px] font-semibold text-ink hover:bg-white/60">Profissionais</a>
+        <a href="#avaliacoes" class="mobile-nav-link min-h-[48px] px-4 rounded-2xl flex items-center text-[15px] font-semibold text-ink hover:bg-white/60">Avaliações</a>
+        <a href="#localizacao" class="mobile-nav-link min-h-[48px] px-4 rounded-2xl flex items-center text-[15px] font-semibold text-ink hover:bg-white/60">Localização e contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- =================================================================== -->
+    <!-- SEÇÃO 1: HERO GLASSMÓRFICA INSPIRADA NA REFERÊNCIA "HUSH"           -->
+    <!-- =================================================================== -->
+    <section id="inicio" class="relative pt-20 pb-14 sm:pt-24 sm:pb-20 lg:pt-24 lg:pb-24 px-3 sm:px-6 lg:px-8">
+      <!-- Feixe de luz quente pêssego/dourado irradiando abaixo da moldura -->
+      <div
+        class="pointer-events-none absolute left-1/2 -translate-x-1/2 bottom-0 w-[92%] max-w-2xl h-44 sm:h-56 rounded-full blur-[64px] opacity-90"
+        style="background: radial-gradient(ellipse at center, #fff0d6 0%, #f8d2b4 45%, rgba(216, 190, 199, 0.35) 75%, transparent 100%);"
+        aria-hidden="true"
+      ></div>
+
+      <!-- Moldura principal arredondada em vidro fosco -->
+      <div class="relative max-w-6xl mx-auto rounded-[28px] sm:rounded-[36px] glass-hero-frame overflow-hidden px-4 pt-5 pb-6 sm:px-8 sm:pt-9 sm:pb-10 lg:px-12 lg:pt-10 lg:pb-11">
+        <!-- Halo difuso pêssego/âmbar na base central da moldura -->
+        <div
+          class="pointer-events-none absolute left-1/2 -translate-x-1/2 bottom-20 sm:bottom-24 w-[84%] max-w-xl h-32 rounded-full blur-[46px] opacity-90"
+          style="background: radial-gradient(ellipse at center, #fff5e3 0%, #f8d2b4 50%, transparent 82%);"
+          aria-hidden="true"
+        ></div>
+
+        <!-- Identificação superior (Eyebrow) -->
+        <div class="relative z-20 flex justify-center">
+          <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full glass-pill text-[12px] sm:text-[13px] font-semibold tracking-[0.04em] text-ink">
+            <span class="w-2 h-2 rounded-full bg-[#6a5ae0]" aria-hidden="true"></span>
+            Oral City · Ourinhos, SP
+          </span>
+        </div>
+
+        <!-- Palco visual central: ORAL gigante + CITY menor ao fundo + Medalhão 3D Iridescente da Oral City -->
+        <div class="relative flex flex-col items-center justify-center mt-2 sm:mt-3">
+          <!-- Tipografia monumental decorativa estilo HUSH -->
+          <div class="w-full text-center flex flex-col items-center pointer-events-none" aria-hidden="true">
+            <span class="hero-monumental-oral block text-[33vw] sm:text-[24vw] lg:text-[220px] xl:text-[248px]">
+              ORAL
+            </span>
+            <span class="hero-monumental-city block text-[20px] sm:text-[30px] lg:text-[38px] -mt-1 sm:-mt-2 pl-[0.42em]">
+              CITY
+            </span>
+          </div>
+
+          <!-- LOGO DA ORAL CITY BEM GRANDE E ESTILIZADA EM 3D IRIDESCENTE -->
+          <div
+            id="hero-medallion-stage"
+            class="medallion-tilt-stage relative -mt-20 sm:-mt-36 lg:-mt-48 z-10 w-[205px] h-[205px] sm:w-[285px] sm:h-[285px] lg:w-[340px] lg:h-[340px] flex items-center justify-center"
+          >
+            <!-- Sombra luminosa dourado-pêssego na base -->
+            <div
+              class="pointer-events-none absolute -bottom-3 left-1/2 -translate-x-1/2 w-[78%] h-10 rounded-full blur-xl opacity-95"
+              style="background: radial-gradient(ellipse at center, #fff6e6 0%, #f5bf98 52%, transparent 84%);"
+              aria-hidden="true"
+            ></div>
+
+            <div id="hero-medallion-tilt" class="medallion-tilt-inner w-full h-full">
+              <div class="medallion-float w-full h-full relative">
+                <svg
+                  viewBox="0 0 440 440"
+                  class="w-full h-full overflow-visible drop-shadow-[0_28px_46px_rgba(58,42,92,0.26)]"
+                  role="img"
+                  aria-label="Emblema 3D iridescente da Oral City com contorno de dente e skyline de edifícios"
+                >
+                  <defs>
+                    <!-- Corpo esférico iridescente: pérola, azul óptico, rosé, champanhe e lavanda -->
+                    <radialGradient id="oralOrbPearl" cx="36%" cy="26%" r="74%">
+                      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.98" />
+                      <stop offset="22%" stop-color="#dcf5ff" stop-opacity="0.9" />
+                      <stop offset="48%" stop-color="#f7d5e4" stop-opacity="0.86" />
+                      <stop offset="72%" stop-color="#f8c8a5" stop-opacity="0.9" />
+                      <stop offset="90%" stop-color="#b8a9dc" stop-opacity="0.94" />
+                      <stop offset="100%" stop-color="#8b7cb8" stop-opacity="0.98" />
+                    </radialGradient>
+
+                    <!-- Aro metálico perolado 3D -->
+                    <linearGradient id="oralRim3D" x1="12%" y1="8%" x2="88%" y2="92%">
+                      <stop offset="0%" stop-color="#ffffff" />
+                      <stop offset="25%" stop-color="#e5f4fc" />
+                      <stop offset="52%" stop-color="#f8d2b4" />
+                      <stop offset="78%" stop-color="#c4b3de" />
+                      <stop offset="100%" stop-color="#fff7ee" />
+                    </linearGradient>
+
+                    <!-- Alto-relevo champanhe/prata do ícone oficial da Oral City -->
+                    <linearGradient id="oralReliefMetal" x1="10%" y1="0%" x2="90%" y2="100%">
+                      <stop offset="0%" stop-color="#ffffff" />
+                      <stop offset="35%" stop-color="#fbf3ec" />
+                      <stop offset="65%" stop-color="#e2d9ed" />
+                      <stop offset="86%" stop-color="#f9dec9" />
+                      <stop offset="100%" stop-color="#ccc2db" />
+                    </linearGradient>
+
+                    <!-- Ondas internas fluidas iridescentes -->
+                    <linearGradient id="oralWavePeach" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#ffebd2" stop-opacity="0.86" />
+                      <stop offset="52%" stop-color="#f3a99c" stop-opacity="0.58" />
+                      <stop offset="100%" stop-color="#a994d8" stop-opacity="0.46" />
+                    </linearGradient>
+
+                    <linearGradient id="oralWaveOpticalBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+                      <stop offset="0%" stop-color="#ccf2ff" stop-opacity="0.74" />
+                      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.88" />
+                      <stop offset="100%" stop-color="#f7d2e7" stop-opacity="0.54" />
+                    </linearGradient>
+
+                    <!-- Sombra de profundidade 3D para o relevo -->
+                    <filter id="oralExtrudeShadow" x="-15%" y="-15%" width="130%" height="130%">
+                      <feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#4e3a73" flood-opacity="0.34" />
+                    </filter>
+
+                    <clipPath id="oralMedallionClip">
+                      <circle cx="220" cy="220" r="182" />
+                    </clipPath>
+                  </defs>
+
+                  <!-- Anel externo e esfera iridescente -->
+                  <circle cx="220" cy="220" r="196" fill="url(#oralRim3D)" />
+                  <circle cx="220" cy="220" r="182" fill="url(#oralOrbPearl)" />
+
+                  <!-- Ondas fluidas iridescentes internas -->
+                  <g clip-path="url(#oralMedallionClip)">
+                    <path
+                      d="M18 252 C95 210, 155 288, 238 242 C310 202, 368 256, 426 226 L426 420 L18 420 Z"
+                      fill="url(#oralWavePeach)"
+                    />
+                    <path
+                      d="M20 278 C110 245, 180 315, 275 266 C340 232, 390 272, 428 256"
+                      fill="none"
+                      stroke="#fff7ee"
+                      stroke-opacity="0.8"
+                      stroke-width="6"
+                      stroke-linecap="round"
+                    />
+                    <path
+                      d="M28 195 C105 148, 175 204, 255 162 C318 128, 376 168, 418 148"
+                      fill="none"
+                      stroke="url(#oralWaveOpticalBlue)"
+                      stroke-width="18"
+                      stroke-linecap="round"
+                      opacity="0.56"
+                    />
+                    <!-- Reflexo especular vítreo superior -->
+                    <ellipse
+                      cx="164"
+                      cy="116"
+                      rx="84"
+                      ry="44"
+                      transform="rotate(-24 164 116)"
+                      fill="#ffffff"
+                      fill-opacity="0.54"
+                    />
+                  </g>
+
+                  <!-- Bordas internas de luz 3D -->
+                  <circle cx="220" cy="220" r="182" fill="none" stroke="rgba(255,255,255,0.88)" stroke-width="3.5" />
+                  <circle cx="220" cy="220" r="195" fill="none" stroke="rgba(88,72,130,0.22)" stroke-width="2" />
+
+                  <!-- ÍCONE OFICIAL DA ORAL CITY EM ALTO-RELEVO 3D -->
+                  <g filter="url(#oralExtrudeShadow)">
+                    <!-- Contorno estilizado de dente -->
+                    <path
+                      d="M116 238 C98 188, 98 134, 128 112 C152 94, 186 100, 212 114 C194 108, 162 104, 138 120 C114 136, 112 184, 124 236 Z"
+                      fill="url(#oralReliefMetal)"
+                    />
+                    <path
+                      d="M180 128 C218 138, 256 114, 294 102 C330 92, 354 114, 352 152 C350 186, 338 214, 326 238 C334 210, 342 182, 342 152 C342 122, 324 108, 294 116 C258 126, 220 144, 180 128 Z"
+                      fill="url(#oralReliefMetal)"
+                    />
+
+                    <!-- Skyline de prédios no centro do dente -->
+                    <g fill="url(#oralReliefMetal)">
+                      <path d="M136 254 L136 218 L184 226 L184 254 Z" />
+                      <rect x="152" y="182" width="32" height="42" rx="1.5" />
+                      <path d="M188 254 L188 156 L194 156 L194 146 C201 151, 209 151, 216 146 L216 156 L221 156 L221 254 Z" />
+                      <path d="M225 254 L225 232 L248 232 L248 254 Z" />
+                      <path d="M228 232 C228 220, 245 220, 245 232 Z" />
+                      <path d="M234 221 L236.5 210 L239 221 Z" />
+                      <path d="M254 254 L254 190 L262 190 L262 182 L268 173 L274 182 L274 190 L282 190 L282 254 Z" />
+                      <rect x="285" y="192" width="28" height="62" rx="1.5" />
+                      <path d="M108 256 Q220 250 332 256 Q220 260 108 256 Z" />
+                    </g>
+
+                    <!-- Linhas sutis das janelas -->
+                    <g stroke="rgba(88,72,130,0.28)" stroke-width="1.3">
+                      <line x1="193" y1="168" x2="216" y2="168" />
+                      <line x1="193" y1="178" x2="216" y2="178" />
+                      <line x1="193" y1="188" x2="216" y2="188" />
+                      <line x1="193" y1="198" x2="216" y2="198" />
+                      <line x1="193" y1="208" x2="216" y2="208" />
+                      <line x1="193" y1="218" x2="216" y2="218" />
+                      <line x1="193" y1="228" x2="216" y2="228" />
+                    </g>
+
+                    <!-- Tipografia "Oral City · Soluções Odontológicas" -->
+                    <text
+                      x="220"
+                      y="305"
+                      text-anchor="middle"
+                      fill="url(#oralReliefMetal)"
+                      font-family="DM Sans, sans-serif"
+                      font-size="44"
+                      font-weight="700"
+                      letter-spacing="-0.02em"
+                    >
+                      Oral City
+                    </text>
+                    <text
+                      x="220"
+                      y="327"
+                      text-anchor="middle"
+                      fill="#fbf7f3"
+                      fill-opacity="0.92"
+                      font-family="DM Sans, sans-serif"
+                      font-size="11.5"
+                      font-weight="600"
+                      letter-spacing="0.14em"
+                    >
+                      SOLUÇÕES ODONTOLÓGICAS
+                    </text>
+                  </g>
+
+                  <!-- Brilho especular suave -->
+                  <circle cx="152" cy="112" r="9.5" fill="#ffffff" class="sheen-glow" />
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <!-- H1 Editorial Único da Página + Subtítulo claro e legível -->
+          <div class="relative z-20 text-center max-w-2xl mx-auto mt-3 sm:mt-4 px-1">
+            <h1 class="text-[28px] sm:text-[38px] lg:text-[42px] font-bold tracking-[-0.03em] leading-[1.12] text-ink">
+              Precisão no cuidado. <span class="text-[#5848d6]">Harmonia no sorriso.</span>
+            </h1>
+            <p class="mt-2.5 text-[15px] sm:text-[17px] leading-[1.58] text-inkMuted max-w-[54ch] mx-auto">
+              Implantes dentários, ortodontia e harmonização facial no centro de Ourinhos. Conheça os profissionais e agende sua avaliação.
+            </p>
+          </div>
+        </div>
+
+        <!-- Rodapé interno da moldura da Hero: 4 Métricas + Botão Principal Central -->
+        <div class="relative z-20 mt-6 sm:mt-8 grid grid-cols-2 lg:grid-cols-5 items-center gap-y-5 gap-x-4 pt-2">
+          <!-- Métrica 1 (esquerda) -->
+          <div class="text-center lg:text-left order-2 lg:order-1">
+            <p class="font-display text-[32px] sm:text-[40px] leading-none text-cream drop-shadow-[0_4px_16px_rgba(46,34,74,0.22)]">
+              3.996+
+            </p>
+            <p class="mt-1 text-[13px] font-medium text-inkMuted">implantes realizados</p>
+          </div>
+
+          <!-- Métrica 2 (esquerda) -->
+          <div class="text-center lg:text-left order-3 lg:order-2">
+            <p class="font-display text-[32px] sm:text-[40px] leading-none text-cream drop-shadow-[0_4px_16px_rgba(46,34,74,0.22)]">
+              29 anos
+            </p>
+            <p class="mt-1 text-[13px] font-medium text-inkMuted">de experiência</p>
+          </div>
+
+          <!-- Centro: Botão Pílula Índigo-Violeta + Links Discretos -->
+          <div class="col-span-2 lg:col-span-1 order-1 lg:order-3 flex flex-col items-center justify-center">
+            <a
+              id="hero-primary-cta"
+              data-wa-key="general"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-primary-indigo inline-flex items-center justify-center gap-2 min-h-[52px] px-6 sm:px-7 rounded-full text-[15px] font-semibold whitespace-nowrap w-full sm:w-auto"
+            >
+              <svg class="w-[18px] h-[18px] shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2Zm5.8 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-2.99 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.77-.36.19 0 .39.01.56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.14.07.15.12.32.02.51-.1.2-.14.32-.29.49-.14.17-.3.38-.43.51-.14.14-.29.3-.13.58.17.29.75 1.23 1.6 1.99 1.1.98 2.02 1.28 2.31 1.43.29.14.46.12.63-.07.17-.2.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.15.48.22.55.34.07.12.07.7-.17 1.38Z"/>
+              </svg>
+              Agendar pelo WhatsApp
+            </a>
+
+            <!-- Links discretos abaixo do CTA -->
+            <div class="mt-2.5 flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-[13px] font-semibold">
+              <a
+                href="#profissionais"
+                class="inline-flex items-center gap-1 min-h-[44px] text-ink hover:text-[#5848d6] transition-colors whitespace-nowrap"
+              >
+                Conhecer os profissionais <span aria-hidden="true">→</span>
+              </a>
+              <a
+                href="#avaliacoes"
+                class="inline-flex items-center gap-1.5 min-h-[44px] text-inkMuted hover:text-ink transition-colors whitespace-nowrap"
+              >
+                <span class="text-[#d98a1c] tracking-tight" aria-hidden="true">★★★★★</span>
+                <span>5 estrelas no Google</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Métrica 3 (direita) -->
+          <a href="#avaliacoes" class="text-center lg:text-right order-4 group">
+            <p class="font-display text-[32px] sm:text-[40px] leading-none text-cream drop-shadow-[0_4px_16px_rgba(46,34,74,0.22)] group-hover:text-white transition-colors">
+              5.0 <span class="text-[#ffe299] text-[24px] sm:text-[30px] align-top">★</span>
+            </p>
+            <p class="mt-1 text-[13px] font-medium text-inkMuted underline decoration-inkMuted/30 underline-offset-4">
+              avaliação no Google
+            </p>
+          </a>
+
+          <!-- Métrica 4 (direita) -->
+          <div class="text-center lg:text-right order-5">
+            <p class="font-display text-[32px] sm:text-[40px] leading-none text-cream drop-shadow-[0_4px_16px_rgba(46,34,74,0.22)]">
+              Ourinhos
+            </p>
+            <p class="mt-1 text-[13px] font-medium text-inkMuted">centro · SP</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SEÇÃO 2: TRATAMENTOS — “QUAL CUIDADO VOCÊ PROCURA?”                 -->
+    <!-- =================================================================== -->
+    <section id="tratamentos" class="py-16 sm:py-20 lg:py-24 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-6xl mx-auto">
+        <div class="reveal-block max-w-2xl mb-10 sm:mb-12">
+          <p class="text-[12px] font-bold uppercase tracking-[0.16em] text-inkMuted mb-2">TRATAMENTOS</p>
+          <h2 class="section-display-title text-[38px] sm:text-[50px] lg:text-[56px] leading-[1.02]">
+            Qual cuidado você procura?
+          </h2>
+          <p class="mt-3 text-[16px] sm:text-[17px] leading-[1.6] text-inkMuted">
+            Escolha a área que mais faz sentido para o seu momento e converse diretamente com a recepção da Oral City.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Cartão 1: Implantes dentários -->
+          <article class="reveal-block glass-card rounded-[28px] overflow-hidden flex flex-col">
+            <div class="relative h-48 flex items-center justify-center overflow-hidden bg-white/30 border-b border-white/50">
+              <div
+                class="absolute w-44 h-44 rounded-full blur-[38px] opacity-85 pointer-events-none"
+                style="background: radial-gradient(circle, #ffe4c2 0%, #f2b791 55%, transparent 82%);"
+                aria-hidden="true"
+              ></div>
+              <svg viewBox="0 0 280 180" class="relative z-10 w-full h-full" aria-hidden="true">
+                <defs>
+                  <linearGradient id="trImplantPearl" x1="15%" y1="10%" x2="85%" y2="90%">
+                    <stop offset="0%" stop-color="#ffffff" />
+                    <stop offset="55%" stop-color="#fdeee0" />
+                    <stop offset="100%" stop-color="#e3bfa5" />
+                  </linearGradient>
+                  <linearGradient id="trImplantTitanium" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#b7afc9" />
+                    <stop offset="45%" stop-color="#ffffff" />
+                    <stop offset="100%" stop-color="#9e94b8" />
+                  </linearGradient>
+                </defs>
+                <!-- Lâmina translúcida champanhe ao fundo -->
+                <path d="M84 152 C92 92, 134 38, 198 22 C188 86, 172 134, 152 162 Z" fill="#f8d2b4" fill-opacity="0.45" />
+                <!-- Coroa perolada -->
+                <path d="M104 26 C104 10, 176 10, 176 26 C176 64, 162 90, 140 90 C118 90, 104 64, 104 26 Z" fill="url(#trImplantPearl)" stroke="#ffffff" stroke-width="2" />
+                <!-- Corpo em titânio acetinado -->
+                <rect x="122" y="104" width="36" height="62" rx="8" fill="url(#trImplantTitanium)" />
+                <line x1="118" y1="120" x2="162" y2="116" stroke="#62577d" stroke-opacity="0.65" stroke-width="2.2" stroke-linecap="round" />
+                <line x1="118" y1="136" x2="162" y2="132" stroke="#62577d" stroke-opacity="0.65" stroke-width="2.2" stroke-linecap="round" />
+                <line x1="118" y1="152" x2="162" y2="148" stroke="#62577d" stroke-opacity="0.65" stroke-width="2.2" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div class="p-6 flex flex-col flex-1">
+              <h3 class="text-[22px] font-bold tracking-[-0.02em] text-ink">Implantes dentários</h3>
+              <p class="mt-2.5 text-[15px] leading-[1.62] text-inkMuted flex-1">
+                Quer repor um ou mais dentes? A avaliação é o primeiro passo para conhecer as possibilidades para o seu caso.
+              </p>
+              <a
+                data-wa-key="implantes"
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="mt-6 btn-secondary-glass min-h-[48px] px-5 rounded-full inline-flex items-center justify-between text-[14px] font-semibold"
+              >
+                <span>Conversar sobre implantes</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Cartão 2: Ortodontia -->
+          <article class="reveal-block glass-card rounded-[28px] overflow-hidden flex flex-col">
+            <div class="relative h-48 flex items-center justify-center overflow-hidden bg-white/30 border-b border-white/50">
+              <div
+                class="absolute w-44 h-44 rounded-full blur-[38px] opacity-85 pointer-events-none"
+                style="background: radial-gradient(circle, #c8dcff 0%, #8690f5 55%, transparent 82%);"
+                aria-hidden="true"
+              ></div>
+              <svg viewBox="0 0 280 180" class="relative z-10 w-full h-full" aria-hidden="true">
+                <defs>
+                  <linearGradient id="trOrthoBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#ffffff" stop-opacity="0.96" />
+                    <stop offset="45%" stop-color="#9fb8ff" stop-opacity="0.92" />
+                    <stop offset="100%" stop-color="#5848d6" stop-opacity="0.88" />
+                  </linearGradient>
+                </defs>
+                <!-- Curva translúcida azul óptico inspirada em arcada -->
+                <path d="M44 28 C54 128, 106 150, 140 150 C174 150, 226 128, 236 28" fill="none" stroke="url(#trOrthoBlue)" stroke-width="22" stroke-linecap="round" />
+                <path d="M60 34 C70 116, 112 134, 140 134 C168 134, 210 116, 220 34" fill="none" stroke="#ffffff" stroke-opacity="0.85" stroke-width="4.5" stroke-linecap="round" />
+                <circle cx="96" cy="116" r="4.5" fill="#ffffff" />
+                <circle cx="118" cy="130" r="4.5" fill="#ffffff" />
+                <circle cx="140" cy="134" r="4.5" fill="#ffffff" />
+                <circle cx="162" cy="130" r="4.5" fill="#ffffff" />
+                <circle cx="184" cy="116" r="4.5" fill="#ffffff" />
+              </svg>
+            </div>
+            <div class="p-6 flex flex-col flex-1">
+              <h3 class="text-[22px] font-bold tracking-[-0.02em] text-ink">Ortodontia</h3>
+              <p class="mt-2.5 text-[15px] leading-[1.62] text-inkMuted flex-1">
+                Converse sobre o alinhamento dos dentes, a mordida e a função do sorriso.
+              </p>
+              <a
+                data-wa-key="ortodontia"
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="mt-6 btn-secondary-glass min-h-[48px] px-5 rounded-full inline-flex items-center justify-between text-[14px] font-semibold"
+              >
+                <span>Conversar sobre ortodontia</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Cartão 3: Harmonização facial -->
+          <article class="reveal-block glass-card rounded-[28px] overflow-hidden flex flex-col">
+            <div class="relative h-48 flex items-center justify-center overflow-hidden bg-white/30 border-b border-white/50">
+              <div
+                class="absolute w-44 h-44 rounded-full blur-[38px] opacity-85 pointer-events-none"
+                style="background: radial-gradient(circle, #ffd9e2 0%, #dfa1c4 55%, transparent 82%);"
+                aria-hidden="true"
+              ></div>
+              <svg viewBox="0 0 280 180" class="relative z-10 w-full h-full" aria-hidden="true">
+                <defs>
+                  <linearGradient id="trHarmRose" x1="10%" y1="0%" x2="90%" y2="100%">
+                    <stop offset="0%" stop-color="#fff6f9" stop-opacity="0.96" />
+                    <stop offset="50%" stop-color="#f2b9cb" stop-opacity="0.9" />
+                    <stop offset="100%" stop-color="#c3a0dc" stop-opacity="0.88" />
+                  </linearGradient>
+                </defs>
+                <!-- Lâmina de vidro rosé/lilás em perfil abstrato -->
+                <path
+                  d="M104 14 C144 22, 168 48, 164 76 C162 88, 184 98, 182 110 C180 120, 164 122, 166 132 C168 142, 158 150, 156 160 C154 170, 134 174, 108 174 L68 174 C82 132, 86 72, 104 14 Z"
+                  fill="url(#trHarmRose)"
+                />
+                <path d="M112 24 C144 32, 160 54, 156 78 C154 88, 172 98, 170 108" fill="none" stroke="#ffffff" stroke-opacity="0.85" stroke-width="4" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div class="p-6 flex flex-col flex-1">
+              <h3 class="text-[22px] font-bold tracking-[-0.02em] text-ink">Harmonização facial</h3>
+              <p class="mt-2.5 text-[15px] leading-[1.62] text-inkMuted flex-1">
+                Apresente suas dúvidas e o que gostaria de cuidar em uma avaliação individual.
+              </p>
+              <a
+                data-wa-key="harmonizacao"
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="mt-6 btn-secondary-glass min-h-[48px] px-5 rounded-full inline-flex items-center justify-between text-[14px] font-semibold"
+              >
+                <span>Conversar sobre harmonização</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SEÇÃO 3: PROFISSIONAIS — COM OS 3 RETRATOS REAIS                    -->
+    <!-- =================================================================== -->
+    <section id="profissionais" class="py-16 sm:py-20 lg:py-24 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-6xl mx-auto">
+        <div class="reveal-block max-w-2xl mb-10 sm:mb-12">
+          <p class="text-[12px] font-bold uppercase tracking-[0.16em] text-inkMuted mb-2">CORPO CLÍNICO</p>
+          <h2 class="section-display-title text-[38px] sm:text-[50px] lg:text-[56px] leading-[1.02]">
+            Conheça os profissionais da Oral City
+          </h2>
+        </div>
+
+        <!-- Cartão amplo em destaque: Dr. Rodolfo Moia Teixeira -->
+        <article
+          id="perfil-dr-rodolfo"
+          data-hide-sticky-bar="true"
+          class="reveal-block glass-card-strong rounded-[30px] overflow-hidden mb-7"
+        >
+          <div class="grid grid-cols-1 lg:grid-cols-12 items-stretch">
+            <!-- Retrato real: Dr. Rodolfo com touca, luva e modelo de implante -->
+            <div class="lg:col-span-5 p-4 sm:p-5 lg:p-6 flex items-center justify-center">
+              <div class="w-full aspect-[4/5] max-h-[520px] rounded-[22px] overflow-hidden border border-white/65 shadow-lg bg-white/30">
+                <img
+                  src="https://i.postimg.cc/hvqmD6th/affc8d0b-02b1-4718-9797-fe1d457a7ca4.png"
+                  alt="Dr. Rodolfo Moia Teixeira, cirurgião-dentista e implantodontista da Oral City, segurando modelo de implantes dentários"
+                  loading="lazy"
+                  decoding="async"
+                  class="w-full h-full object-cover object-center"
+                  onerror="this.onerror=null; this.src='https://placehold.co/600x750/d8bec7/1e1924?text=Dr.+Rodolfo+Moia';"
+                />
+              </div>
+            </div>
+
+            <!-- Conteúdo editorial do Dr. Rodolfo -->
+            <div class="lg:col-span-7 p-6 pt-2 sm:p-8 lg:p-10 flex flex-col justify-center">
+              <div class="flex flex-wrap items-center gap-2 text-[13px] font-semibold text-inkMuted">
+                <span>Cirurgião-dentista e implantodontista</span>
+                <span aria-hidden="true">·</span>
+                <span class="px-3 py-1 rounded-full bg-white/65 border border-white/80 text-ink">CRO-SP 70.213</span>
+              </div>
+
+              <h3 class="mt-3 text-[28px] sm:text-[36px] font-bold tracking-[-0.03em] leading-[1.1] text-ink">
+                Dr. Rodolfo Moia Teixeira
+              </h3>
+
+              <p class="mt-4 text-[16px] sm:text-[17px] leading-[1.62] text-inkMuted max-w-[48ch]">
+                O Dr. Rodolfo Moia Teixeira atende em Ourinhos e região, com atuação em implantodontia.
+              </p>
+
+              <!-- Destaque editorial estático vinculado diretamente ao nome dele -->
+              <div class="mt-6 inline-flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-3.5 px-5 py-4 rounded-2xl bg-white/60 border border-white/80 max-w-fit shadow-sm">
+                <span class="font-display text-[36px] sm:text-[42px] leading-none text-[#5848d6]">3.996+</span>
+                <span class="text-[15px] sm:text-[16px] font-semibold text-ink">Mais de 3.996 implantes realizados.</span>
+              </div>
+
+              <!-- Contatos individuais do Dr. Rodolfo (separados dos contatos da clínica) -->
+              <div class="mt-7 flex flex-col sm:flex-row flex-wrap gap-3">
+                <a
+                  data-wa-key="rodolfo"
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-primary-indigo inline-flex items-center justify-center gap-2 min-h-[50px] px-6 rounded-full text-[15px] font-semibold"
+                >
+                  Falar com o Dr. Rodolfo
+                </a>
+                <a
+                  data-link-key="rodolfoInstagram"
+                  href="https://www.instagram.com/drrodolfomoia/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-secondary-glass inline-flex items-center justify-center gap-2 min-h-[50px] px-5 rounded-full text-[15px] font-semibold"
+                >
+                  Instagram do Dr. Rodolfo <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Duas colunas equilibradas abaixo: Dr. João Carlos e Dr. Marcelo -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-7">
+          <!-- Dr. João Carlos Olímpio Vieira -->
+          <article class="reveal-block glass-card rounded-[28px] overflow-hidden flex flex-col">
+            <div class="p-4 sm:p-5 pb-0">
+              <div class="w-full aspect-[4/5] max-h-[460px] rounded-[20px] overflow-hidden border border-white/65 bg-white/30">
+                <img
+                  src="https://i.postimg.cc/0jx6RSVb/90fb8323-837c-4fff-8301-f14f9013349c.png"
+                  alt="Dr. João Carlos Olímpio Vieira, cirurgião-dentista e ortodontista da Oral City"
+                  loading="lazy"
+                  decoding="async"
+                  class="w-full h-full object-cover object-[50%_18%]"
+                  onerror="this.onerror=null; this.src='https://placehold.co/600x750/c3b7cf/1e1924?text=Dr.+Joao+Carlos';"
+                />
+              </div>
+            </div>
+
+            <div class="p-6 flex flex-col flex-1">
+              <div class="flex flex-wrap items-center gap-2 text-[13px] font-semibold text-inkMuted">
+                <span>Cirurgião-dentista e ortodontista</span>
+                <span aria-hidden="true">·</span>
+                <span class="px-2.5 py-0.5 rounded-full bg-white/65 border border-white/80 text-ink">CRO PR-CD-18055</span>
+              </div>
+
+              <h3 class="mt-3 text-[23px] sm:text-[25px] font-bold tracking-[-0.025em] leading-[1.18] text-ink">
+                Dr. João Carlos Olímpio Vieira
+              </h3>
+
+              <p class="mt-3 text-[15px] sm:text-[16px] leading-[1.62] text-inkMuted flex-1">
+                Com quase 29 anos de atuação como dentista, o Dr. João Carlos Olímpio Vieira trabalha com o alinhamento dos dentes, a mordida e a função do sorriso. Sua abordagem valoriza a escuta e a orientação individual durante o tratamento.
+              </p>
+
+              <a
+                data-wa-key="joao"
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="mt-6 btn-secondary-glass min-h-[48px] px-5 rounded-full inline-flex items-center justify-between text-[14px] font-semibold"
+              >
+                <span>Consultar horários com o Dr. João</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Dr. Marcelo Martins Moia -->
+          <article class="reveal-block glass-card rounded-[28px] overflow-hidden flex flex-col">
+            <div class="p-4 sm:p-5 pb-0">
+              <div class="w-full aspect-[4/5] max-h-[460px] rounded-[20px] overflow-hidden border border-white/65 bg-white/30">
+                <img
+                  src="https://i.postimg.cc/fRg0tJR2/d6ce42bf-7820-4c12-a53b-b091099863da.png"
+                  alt="Dr. Marcelo Martins Moia, cirurgião-dentista da Oral City"
+                  loading="lazy"
+                  decoding="async"
+                  class="w-full h-full object-cover object-[50%_18%]"
+                  onerror="this.onerror=null; this.src='https://placehold.co/600x750/d8bec7/1e1924?text=Dr.+Marcelo+Moia';"
+                />
+              </div>
+            </div>
+
+            <div class="p-6 flex flex-col flex-1">
+              <div class="flex flex-wrap items-center gap-2 text-[13px] font-semibold text-inkMuted">
+                <span>Cirurgião-dentista</span>
+                <span aria-hidden="true">·</span>
+                <span class="px-2.5 py-0.5 rounded-full bg-white/65 border border-white/80 text-ink">CRO SP-CD-98442</span>
+              </div>
+
+              <h3 class="mt-3 text-[23px] sm:text-[25px] font-bold tracking-[-0.025em] leading-[1.18] text-ink">
+                Dr. Marcelo Martins Moia
+              </h3>
+
+              <p class="mt-3 text-[15px] sm:text-[16px] leading-[1.62] text-inkMuted flex-1">
+                O Dr. Marcelo Martins Moia atua no cuidado da saúde bucal, considerando a estética, a função e o bem-estar do paciente.
+              </p>
+
+              <a
+                data-wa-key="marcelo"
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="mt-6 btn-secondary-glass min-h-[48px] px-5 rounded-full inline-flex items-center justify-between text-[14px] font-semibold"
+              >
+                <span>Consultar horários com o Dr. Marcelo</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SEÇÃO 4: AVALIAÇÕES NO GOOGLE (SETOR DEDICADO)                      -->
+    <!-- =================================================================== -->
+    <section id="avaliacoes" class="relative py-16 sm:py-20 lg:py-24 px-4 sm:px-6 lg:px-8">
+      <!-- Halo suave quente em pêssego/champanhe para pausa visual -->
+      <div
+        class="pointer-events-none absolute left-1/2 -translate-x-1/2 top-1/2 -translate-y-1/2 w-[90%] max-w-4xl h-72 rounded-full blur-[80px] opacity-55"
+        style="background: radial-gradient(ellipse at center, #f8d2b4 0%, rgba(184, 169, 220, 0.35) 58%, transparent 82%);"
+        aria-hidden="true"
+      ></div>
+
+      <div class="relative z-10 max-w-6xl mx-auto">
+        <!-- Cabeçalho da seção + Selo de destaque 5 estrelas no Google -->
+        <div class="reveal-block flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 sm:mb-12">
+          <div class="max-w-2xl">
+            <p class="text-[12px] font-bold uppercase tracking-[0.16em] text-inkMuted mb-2">AVALIAÇÕES NO GOOGLE</p>
+            <h2 class="section-display-title text-[38px] sm:text-[50px] lg:text-[56px] leading-[1.02]">
+              O que os pacientes contam sobre a Oral City
+            </h2>
+          </div>
+
+          <!-- Selo oficial em vidro claro com ícone colorido do Google + 5 estrelas -->
+          <div class="glass-card-strong rounded-full px-5 py-3 inline-flex items-center gap-3.5 self-start md:self-auto shrink-0">
+            <span class="w-9 h-9 rounded-full bg-white flex items-center justify-center shadow-sm shrink-0" aria-hidden="true">
+              <svg class="w-5 h-5" viewBox="0 0 24 24">
+                <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82Z"/>
+                <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96H1.29v3.09C3.26 21.3 7.31 24 12 24Z"/>
+                <path fill="#FBBC05" d="M5.27 14.29A7.12 7.12 0 0 1 4.89 12c0-.79.14-1.56.38-2.29V6.62H1.29A11.99 11.99 0 0 0 0 12c0 1.94.46 3.77 1.29 5.38l3.98-3.09Z"/>
+                <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96Z"/>
+              </svg>
+            </span>
+            <div class="flex flex-col leading-tight">
+              <div class="flex items-center gap-1 text-[#d98a1c] text-[15px]" aria-label="5 de 5 estrelas">
+                <span aria-hidden="true">★</span>
+                <span aria-hidden="true">★</span>
+                <span aria-hidden="true">★</span>
+                <span aria-hidden="true">★</span>
+                <span aria-hidden="true">★</span>
+              </div>
+              <span class="text-[14px] font-bold text-ink mt-0.5">5 estrelas no Google</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 Cartões de Avaliação equilibrados no desktop e fluxo vertical limpo no celular -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Avaliação 1 -->
+          <article class="reveal-block glass-card-strong rounded-[28px] p-7 sm:p-8 flex flex-col justify-between relative overflow-hidden">
+            <div>
+              <div class="flex items-center justify-between gap-3">
+                <div class="flex items-center gap-0.5 text-[#d98a1c] text-[17px]" aria-label="Avaliação 5 estrelas">
+                  <span aria-hidden="true">★</span>
+                  <span aria-hidden="true">★</span>
+                  <span aria-hidden="true">★</span>
+                  <span aria-hidden="true">★</span>
+                  <span aria-hidden="true">★</span>
+                </div>
+                <span class="font-display text-[48px] leading-none text-[#6a5ae0]/20 select-none" aria-hidden="true">“</span>
+              </div>
+
+              <blockquote class="mt-3 text-[18px] sm:text-[19px] leading-[1.58] font-medium text-ink">
+                “Profissionais muito atenciosos, clínica alto nível, super recomendo!”
+              </blockquote>
+            </div>
+
+            <footer class="mt-7 pt-4 border-t border-white/60 flex items-center gap-2.5 text-[13px] font-semibold text-inkMuted">
+              <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82Z"/>
+                <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96H1.29v3.09C3.26 21.3 7.31 24 12 24Z"/>
+                <path fill="#FBBC05" d="M5.27 14.29A7.12 7.12 0 0 1 4.89 12c0-.79.14-1.56.38-2.29V6.62H1.29A11.99 11.99 0 0 0 0 12c0 1.94.46 3.77 1.29 5.38l3.98-3.09Z"/>
+                <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96Z"/>
+              </svg>
+              <span>Avaliação no Google</span>
+            </footer>
+          </article>
+
+          <!-- Avaliação 2 -->
+          <article class="reveal-block glass-card-strong rounded-[28px] p-7 sm:p-8 flex flex-col justify-between relative overflow-hidden">
+            <div>
+              <div class="flex items-center justify-between gap-3">
+                <div class="flex items-center gap-0.5 text-[#d98a1c] text-[17px]" aria-label="Avaliação 5 estrelas">
+                  <span aria-hidden="true">★</span>
+                  <span aria-hidden="true">★</span>
+                  <span aria-hidden="true">★</span>
+                  <span aria-hidden="true">★</span>
+                  <span aria-hidden="true">★</span>
+                </div>
+                <span class="font-display text-[48px] leading-none text-[#6a5ae0]/20 select-none" aria-hidden="true">“</span>
+              </div>
+
+              <blockquote class="mt-3 text-[18px] sm:text-[19px] leading-[1.58] font-medium text-ink">
+                “Simpatia, profissionalismo, atenção constante! Recomendadissimo!”
+              </blockquote>
+            </div>
+
+            <footer class="mt-7 pt-4 border-t border-white/60 flex items-center gap-2.5 text-[13px] font-semibold text-inkMuted">
+              <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82Z"/>
+                <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96H1.29v3.09C3.26 21.3 7.31 24 12 24Z"/>
+                <path fill="#FBBC05" d="M5.27 14.29A7.12 7.12 0 0 1 4.89 12c0-.79.14-1.56.38-2.29V6.62H1.29A11.99 11.99 0 0 0 0 12c0 1.94.46 3.77 1.29 5.38l3.98-3.09Z"/>
+                <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96Z"/>
+              </svg>
+              <span>Avaliação no Google</span>
+            </footer>
+          </article>
+
+          <!-- Avaliação 3 -->
+          <article class="reveal-block glass-card-strong rounded-[28px] p-7 sm:p-8 flex flex-col justify-between relative overflow-hidden">
+            <div>
+              <div class="flex items-center justify-between gap-3">
+                <div class="flex items-center gap-0.5 text-[#d98a1c] text-[17px]" aria-label="Avaliação 5 estrelas">
+                  <span aria-hidden="true">★</span>
+                  <span aria-hidden="true">★</span>
+                  <span aria-hidden="true">★</span>
+                  <span aria-hidden="true">★</span>
+                  <span aria-hidden="true">★</span>
+                </div>
+                <span class="font-display text-[48px] leading-none text-[#6a5ae0]/20 select-none" aria-hidden="true">“</span>
+              </div>
+
+              <blockquote class="mt-3 text-[18px] sm:text-[19px] leading-[1.58] font-medium text-ink">
+                “Pessoas muito atenciosas, atendimento rápido e de qualidade, ótima clínica, recomendo.”
+              </blockquote>
+            </div>
+
+            <footer class="mt-7 pt-4 border-t border-white/60 flex items-center gap-2.5 text-[13px] font-semibold text-inkMuted">
+              <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82Z"/>
+                <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96H1.29v3.09C3.26 21.3 7.31 24 12 24Z"/>
+                <path fill="#FBBC05" d="M5.27 14.29A7.12 7.12 0 0 1 4.89 12c0-.79.14-1.56.38-2.29V6.62H1.29A11.99 11.99 0 0 0 0 12c0 1.94.46 3.77 1.29 5.38l3.98-3.09Z"/>
+                <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96Z"/>
+              </svg>
+              <span>Avaliação no Google</span>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SEÇÃO 5: LOCALIZAÇÃO E CONTATO                                      -->
+    <!-- =================================================================== -->
+    <section id="localizacao" data-hide-sticky-bar="true" class="relative py-16 sm:py-20 lg:py-24 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-6xl mx-auto">
+        <div class="reveal-block relative glass-card-strong rounded-[30px] sm:rounded-[34px] p-7 sm:p-10 lg:p-12 overflow-hidden">
+          <!-- Brilho pêssego/lilás difuso no canto -->
+          <div
+            class="pointer-events-none absolute -bottom-16 -right-12 w-72 h-72 rounded-full blur-[60px] opacity-80"
+            style="background: radial-gradient(circle, #f8d2b4 0%, #d8bec7 52%, transparent 82%);"
+            aria-hidden="true"
+          ></div>
+
+          <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <!-- Esquerda: endereço selecionável, telefone e botões -->
+            <div class="lg:col-span-7">
+              <p class="text-[12px] font-bold uppercase tracking-[0.16em] text-inkMuted mb-2">LOCALIZAÇÃO</p>
+              <h2 class="font-display text-[36px] sm:text-[48px] lg:text-[52px] font-bold uppercase leading-[1.03] tracking-[0.02em] text-ink">
+                Visite a Oral City no centro de Ourinhos
+              </h2>
+
+              <!-- Endereço em texto selecionável -->
+              <address class="not-italic mt-6 text-[18px] sm:text-[20px] leading-[1.58] font-semibold text-ink max-w-[38ch] select-text">
+                Av. Jacinto Ferreira de Sá, 743 – Centro, Ourinhos – SP, 19911-720.
+              </address>
+
+              <!-- Botões de ação -->
+              <div class="mt-7 flex flex-col sm:flex-row flex-wrap gap-3">
+                <a
+                  data-wa-key="general"
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-primary-indigo inline-flex items-center justify-center gap-2 min-h-[52px] px-6 rounded-full text-[15px] font-semibold"
+                >
+                  Agendar na Oral City
+                </a>
+                <a
+                  data-link-key="mapsRoute"
+                  href="https://www.google.com/maps/dir/?api=1&destination=Av.%20Jacinto%20Ferreira%20de%20S%C3%A1%2C%20743%2C%20Centro%2C%20Ourinhos%20-%20SP%2C%2019911-720"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-secondary-glass inline-flex items-center justify-center gap-2 min-h-[52px] px-6 rounded-full text-[15px] font-semibold"
+                >
+                  Ver rota <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+
+              <!-- Telefone legível da recepção -->
+              <div class="mt-6 flex items-center gap-3 text-[16px] text-inkMuted">
+                <span>Recepção:</span>
+                <a
+                  href="tel:+5514981398454"
+                  class="inline-flex items-center min-h-[44px] font-bold text-ink hover:text-[#5848d6] transition-colors"
+                >
+                  (14) 98139-8454
+                </a>
+              </div>
+            </div>
+
+            <!-- Direita (Desktop): detalhe artístico 3D glassmórfico da Oral City / implante -->
+            <div class="hidden lg:flex lg:col-span-5 justify-center" aria-hidden="true">
+              <div class="relative w-72 h-72 rounded-full glass-hero-frame flex items-center justify-center p-6 shadow-xl">
+                <div
+                  class="absolute inset-6 rounded-full blur-2xl opacity-75"
+                  style="background: radial-gradient(circle, #f8d2b4 0%, #b8a9dc 60%, transparent 80%);"
+                ></div>
+                <svg viewBox="0 0 240 240" class="relative z-10 w-full h-full drop-shadow-[0_18px_28px_rgba(62,48,96,0.22)]">
+                  <circle cx="120" cy="120" r="102" fill="url(#oralOrbPearl)" stroke="rgba(255,255,255,0.88)" stroke-width="4" />
+                  <path d="M64 128 C54 100, 54 70, 72 58 C86 48, 104 52, 118 60 C106 56, 88 54, 76 62 C64 70, 62 98, 68 126 Z" fill="#fbf7f3" />
+                  <path d="M98 68 C120 74, 140 60, 162 54 C182 48, 194 60, 192 82 C190 100, 184 114, 178 128 C182 112, 186 98, 186 82 C186 64, 178 58, 162 62 C142 68, 120 78, 98 68 Z" fill="#fbf7f3" />
+                  <rect x="84" y="100" width="15" height="36" fill="#fbf7f3" />
+                  <rect x="103" y="80" width="19" height="56" fill="#fbf7f3" />
+                  <rect x="127" y="110" width="14" height="26" fill="#fbf7f3" />
+                  <rect x="145" y="92" width="17" height="44" fill="#fbf7f3" />
+                  <line x1="68" y1="138" x2="174" y2="138" stroke="#fbf7f3" stroke-width="2.5" stroke-linecap="round" />
+                  <text x="120" y="170" text-anchor="middle" fill="#fbf7f3" font-family="DM Sans, sans-serif" font-size="24" font-weight="700">
+                    Oral City
+                  </text>
+                  <text x="120" y="186" text-anchor="middle" fill="#fbf7f3" fill-opacity="0.9" font-family="DM Sans, sans-serif" font-size="9" font-weight="600" letter-spacing="0.16em">
+                    OURINHOS · SP
+                  </text>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- RODAPÉ (APENAS INFORMAÇÕES DA CLÍNICA — SEM CONTATOS DO DR. RODOLFO)  -->
+  <!-- ===================================================================== -->
+  <footer class="border-t border-white/50 bg-white/30 backdrop-blur-lg py-10 pb-24 md:pb-10 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row md:items-center justify-between gap-6">
+      <div>
+        <a href="#inicio" class="inline-flex items-center gap-2.5 min-h-[44px]">
+          <span class="w-8 h-8 rounded-full glass-pill inline-flex items-center justify-center" aria-hidden="true">
+            <svg class="w-5 h-5" viewBox="0 0 64 64" fill="none">
+              <circle cx="32" cy="32" r="26" stroke="#1e1924" stroke-width="2.8" />
+              <rect x="23.5" y="29" width="4" height="10" fill="#1e1924" />
+              <rect x="29.5" y="22" width="5" height="17" fill="#1e1924" />
+              <rect x="36.5" y="27" width="4" height="12" fill="#1e1924" />
+            </svg>
+          </span>
+          <span class="text-[17px] font-bold tracking-[-0.02em] text-ink">Oral City</span>
+        </a>
+        <p class="mt-1.5 text-[14px] font-medium text-inkMuted">
+          Oral City Implantes e Harmonização Facial · Ourinhos, SP
+        </p>
+      </div>
+
+      <nav aria-label="Navegação do rodapé" class="flex flex-wrap items-center gap-x-6 gap-y-2 text-[14px] font-semibold text-inkMuted">
+        <a href="#inicio" class="py-2 hover:text-ink transition-colors">Início</a>
+        <a href="#tratamentos" class="py-2 hover:text-ink transition-colors">Tratamentos</a>
+        <a href="#profissionais" class="py-2 hover:text-ink transition-colors">Profissionais</a>
+        <a href="#avaliacoes" class="py-2 hover:text-ink transition-colors">Avaliações</a>
+        <a href="#localizacao" class="py-2 hover:text-ink transition-colors">Localização</a>
+        <a
+          data-link-key="clinicInstagram"
+          href="https://www.instagram.com/oralcityourinhos/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="py-2 text-[#5848d6] hover:text-ink transition-colors"
+        >
+          @oralcityourinhos ↗
+        </a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- BARRA INFERIOR INTELIGENTE NO CELULAR                                 -->
+  <!-- ===================================================================== -->
+  <div
+    id="mobile-sticky-bar"
+    class="mobile-sticky-bar md:hidden fixed bottom-0 inset-x-0 z-40 px-4 pt-2.5 bg-white/65 backdrop-blur-xl border-t border-white/70 shadow-[0_-8px_28px_-12px_rgba(30,25,36,0.2)]"
+  >
+    <a
+      data-wa-key="general"
+      href="#"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="btn-primary-indigo w-full min-h-[48px] rounded-full text-[15px] font-semibold inline-flex items-center justify-center gap-2"
+    >
+      Agendar na Oral City
+    </a>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- CONFIGURAÇÃO CENTRALIZADA (SITE_CONFIG) E INTERAÇÕES                  -->
+  <!-- ===================================================================== -->
+  <script>
+    /**
+     * Configuração editável com todos os telefones, mensagens de WhatsApp e URLs da clínica.
+     */
+    const SITE_CONFIG = {
+      phones: {
+        reception: '5514981398454',
+        rodolfo: '5514996314091',
+      },
+      whatsappMessages: {
+        general: {
+          phoneKey: 'reception',
+          text: 'Olá! Encontrei a Oral City de Ourinhos pelo site e gostaria de agendar uma avaliação. Quais horários estão disponíveis?',
+        },
+        implantes: {
+          phoneKey: 'reception',
+          text: 'Olá! Vi a seção de implantes dentários no site da Oral City e gostaria de saber como funciona a primeira avaliação. Podem me orientar?',
+        },
+        ortodontia: {
+          phoneKey: 'reception',
+          text: 'Olá! Gostaria de agendar uma avaliação de ortodontia na Oral City para conversar sobre alinhamento dos dentes e mordida. Quais horários vocês têm?',
+        },
+        harmonizacao: {
+          phoneKey: 'reception',
+          text: 'Olá! Conheci a área de harmonização facial pelo site da Oral City e gostaria de agendar uma avaliação individual. Como faço para marcar?',
+        },
+        rodolfo: {
+          phoneKey: 'rodolfo',
+          text: 'Olá, Dr. Rodolfo! Conheci seu trabalho pelo site da Oral City e gostaria de consultar a disponibilidade para uma avaliação de implantes em Ourinhos.',
+        },
+        joao: {
+          phoneKey: 'reception',
+          text: 'Olá! Vi o perfil do Dr. João Carlos Olímpio Vieira no site da Oral City. Gostaria de consultar os horários para uma avaliação de ortodontia com ele.',
+        },
+        marcelo: {
+          phoneKey: 'reception',
+          text: 'Olá! Vi o perfil do Dr. Marcelo Martins Moia no site da Oral City e gostaria de consultar a disponibilidade para uma avaliação com ele.',
+        },
+      },
+      links: {
+        clinicInstagram: 'https://www.instagram.com/oralcityourinhos/',
+        rodolfoInstagram: 'https://www.instagram.com/drrodolfomoia/',
+        mapsRoute:
+          'https://www.google.com/maps/dir/?api=1&destination=Av.%20Jacinto%20Ferreira%20de%20S%C3%A1%2C%20743%2C%20Centro%2C%20Ourinhos%20-%20SP%2C%2019911-720',
+      },
+    };
+
+    /** Monta URLs reais do WhatsApp com encodeURIComponent */
+    function buildWhatsAppUrl(key) {
+      const entry = SITE_CONFIG.whatsappMessages[key];
+      if (!entry) return '#';
+      const number = SITE_CONFIG.phones[entry.phoneKey];
+      return `https://wa.me/${number}?text=${encodeURIComponent(entry.text)}`;
+    }
+
+    /** Aplica todos os links de WhatsApp e externos a partir do SITE_CONFIG */
+    function hydrateLinks() {
+      try {
+        document.querySelectorAll('[data-wa-key]').forEach((el) => {
+          const key = el.getAttribute('data-wa-key');
+          el.setAttribute('href', buildWhatsAppUrl(key));
+        });
+        document.querySelectorAll('[data-link-key]').forEach((el) => {
+          const key = el.getAttribute('data-link-key');
+          if (SITE_CONFIG.links[key]) {
+            el.setAttribute('href', SITE_CONFIG.links[key]);
+          }
+        });
+      } catch (err) {
+        console.error('Erro ao hidratar links da Oral City:', err);
+      }
+    }
+
+    /** Ativa efeito de vidro mais definido no cabeçalho durante a rolagem */
+    function initHeaderScroll() {
+      const header = document.getElementById('site-header');
+      if (!header) return;
+      const onScroll = () => header.classList.toggle('is-scrolled', window.scrollY > 18);
+      onScroll();
+      window.addEventListener('scroll', onScroll, { passive: true });
+    }
+
+    /** Menu mobile acessível com devolução de foco ao fechar */
+    function initMobileMenu() {
+      const btn = document.getElementById('mobile-menu-btn');
+      const drawer = document.getElementById('mobile-menu-drawer');
+      const iconOpen = document.getElementById('menu-icon-open');
+      const iconClose = document.getElementById('menu-icon-close');
+      if (!btn || !drawer) return;
+
+      const setOpen = (isOpen, restoreFocus = false) => {
+        btn.setAttribute('aria-expanded', String(isOpen));
+        btn.setAttribute('aria-label', isOpen ? 'Fechar menu de navegação' : 'Abrir menu de navegação');
+        drawer.classList.toggle('hidden', !isOpen);
+        iconOpen.classList.toggle('hidden', isOpen);
+        iconClose.classList.toggle('hidden', !isOpen);
+        if (!isOpen && restoreFocus) {
+          btn.focus();
+        }
+      };
+
+      btn.addEventListener('click', () => {
+        const currentlyOpen = btn.getAttribute('aria-expanded') === 'true';
+        setOpen(!currentlyOpen, currentlyOpen);
+      });
+
+      drawer.querySelectorAll('.mobile-nav-link').forEach((link) => {
+        link.addEventListener('click', () => setOpen(false, false));
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && btn.getAttribute('aria-expanded') === 'true') {
+          setOpen(false, true);
+        }
+      });
+    }
+
+    /** Efeito sutil de inclinação 3D (tilt) no medalhão da Hero no desktop */
+    function initMedallion3DTilt() {
+      const stage = document.getElementById('hero-medallion-stage');
+      const tilt = document.getElementById('hero-medallion-tilt');
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (!stage || !tilt || reducedMotion) return;
+
+      stage.addEventListener('mousemove', (e) => {
+        const rect = stage.getBoundingClientRect();
+        const x = (e.clientX - rect.left) / rect.width - 0.5;
+        const y = (e.clientY - rect.top) / rect.height - 0.5;
+        const rotateY = x * 16;
+        const rotateX = -y * 16;
+        tilt.style.transform = `rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg)`;
+      });
+
+      stage.addEventListener('mouseleave', () => {
+        tilt.style.transform = 'rotateX(0deg) rotateY(0deg)';
+      });
+    }
+
+    /** Barra inferior fixa inteligente no mobile: some quando há outro CTA de agendamento em foco */
+    function initMobileStickyBar() {
+      const stickyBar = document.getElementById('mobile-sticky-bar');
+      const heroCta = document.getElementById('hero-primary-cta');
+      const hideZones = document.querySelectorAll('[data-hide-sticky-bar="true"]');
+      if (!stickyBar || !heroCta || !('IntersectionObserver' in window)) return;
+
+      let heroCtaVisible = true;
+      const visibleHideZones = new Set();
+
+      const updateVisibility = () => {
+        const shouldShow = !heroCtaVisible && visibleHideZones.size === 0;
+        stickyBar.classList.toggle('is-shown', shouldShow);
+      };
+
+      new IntersectionObserver(
+        (entries) => {
+          heroCtaVisible = entries[0].isIntersecting;
+          updateVisibility();
+        },
+        { threshold: 0.1 }
+      ).observe(heroCta);
+
+      const zoneObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) visibleHideZones.add(entry.target);
+            else visibleHideZones.delete(entry.target);
+          });
+          updateVisibility();
+        },
+        { threshold: 0.12 }
+      );
+
+      hideZones.forEach((zone) => zoneObserver.observe(zone));
+    }
+
+    /** Revelação suave única dos blocos durante a rolagem */
+    function initScrollReveal() {
+      const blocks = document.querySelectorAll('.reveal-block');
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (reducedMotion || !('IntersectionObserver' in window)) {
+        blocks.forEach((b) => b.classList.add('is-visible'));
+        return;
+      }
+
+      const observer = new IntersectionObserver(
+        (entries, obs) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              obs.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.1, rootMargin: '0px 0px -24px 0px' }
+      );
+
+      blocks.forEach((b) => observer.observe(b));
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      hydrateLinks();
+      initHeaderScroll();
+      initMobileMenu();
+      initMedallion3DTilt();
+      initMobileStickyBar();
+      initScrollReveal();
+    });
+  </script>
+</body>
+</html>
